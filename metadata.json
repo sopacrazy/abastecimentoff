@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de Sugestão de Abastecimento",
+  "description": "Calculadora inteligente de reabastecimento baseada em média de vendas mensais.",
+  "requestFramePermissions": []
+}
